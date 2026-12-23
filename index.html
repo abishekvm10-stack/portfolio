@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abishek VM | Data science student</title>
+<meta name="description" content="Portfolio of Abishek VM, an Integrated MSc Data Science student at Amrita Vishwa Vidyapeetham, Coimbatore. Research on trust in AI explanations, Tamil-English code-mixing, and cloud costs.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Libre+Caslon+Display&display=swap">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="name" href="#main">Abishek VM</a>
+  <nav aria-label="Main">
+    <a href="#research">Research</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <div>
+      <h1>I study data science and look for the reasons behind the numbers.</h1>
+      <p class="lead">I'm Abishek, an Integrated MSc Data Science student at Amrita Vishwa Vidyapeetham, Coimbatore.</p>
+      <p><a class="button" href="#research">Read about my research</a></p>
+    </div>
+    <figure>
+      <figcaption>
+        <strong>Find the line of best fit</strong>
+        <span>Drag any dot and the line moves to fit them all again</span>
+      </figcaption>
+      <svg id="plot" viewBox="0 0 420 300" role="group" aria-label="Scatter plot of 14 dots with a line of best fit">
+        <path class="axis" d="M0 0V300H420"/>
+        <line class="gap" x1="28" x2="28" y1="236" y2="253.8"/><line class="gap" x1="58" x2="58" y1="262" y2="238.8"/><line class="gap" x1="88" x2="88" y1="205" y2="223.9"/><line class="gap" x1="116" x2="116" y1="226" y2="209.9"/><line class="gap" x1="146" x2="146" y1="168" y2="195.0"/><line class="gap" x1="176" x2="176" y1="214" y2="180.1"/><line class="gap" x1="204" x2="204" y1="150" y2="166.1"/><line class="gap" x1="236" x2="236" y1="178" y2="150.2"/><line class="gap" x1="264" x2="264" y1="112" y2="136.2"/><line class="gap" x1="292" x2="292" y1="142" y2="122.3"/><line class="gap" x1="322" x2="322" y1="86" y2="107.3"/><line class="gap" x1="350" x2="350" y1="121" y2="93.4"/><line class="gap" x1="376" x2="376" y1="52" y2="80.5"/><line class="gap" x1="400" x2="400" y1="74" y2="68.5"/><line id="line" x1="0" y1="267.7" x2="420" y2="58.5"/><circle class="dot" cx="28" cy="236" r="7" tabindex="0" role="button" aria-label="Dot 1, move with arrow keys"/><circle class="dot" cx="58" cy="262" r="7" tabindex="0" role="button" aria-label="Dot 2, move with arrow keys"/><circle class="dot" cx="88" cy="205" r="7" tabindex="0" role="button" aria-label="Dot 3, move with arrow keys"/><circle class="dot" cx="116" cy="226" r="7" tabindex="0" role="button" aria-label="Dot 4, move with arrow keys"/><circle class="dot" cx="146" cy="168" r="7" tabindex="0" role="button" aria-label="Dot 5, move with arrow keys"/><circle class="dot" cx="176" cy="214" r="7" tabindex="0" role="button" aria-label="Dot 6, move with arrow keys"/><circle class="dot" cx="204" cy="150" r="7" tabindex="0" role="button" aria-label="Dot 7, move with arrow keys"/><circle class="dot" cx="236" cy="178" r="7" tabindex="0" role="button" aria-label="Dot 8, move with arrow keys"/><circle class="dot" cx="264" cy="112" r="7" tabindex="0" role="button" aria-label="Dot 9, move with arrow keys"/><circle class="dot" cx="292" cy="142" r="7" tabindex="0" role="button" aria-label="Dot 10, move with arrow keys"/><circle class="dot" cx="322" cy="86" r="7" tabindex="0" role="button" aria-label="Dot 11, move with arrow keys"/><circle class="dot" cx="350" cy="121" r="7" tabindex="0" role="button" aria-label="Dot 12, move with arrow keys"/><circle class="dot" cx="376" cy="52" r="7" tabindex="0" role="button" aria-label="Dot 13, move with arrow keys"/><circle class="dot" cx="400" cy="74" r="7" tabindex="0" role="button" aria-label="Dot 14, move with arrow keys"/>
+      </svg>
+      <p class="under"><span id="fit" aria-live="polite">The line explains 86% of the ups and downs</span><button id="reset" type="button">Reset</button></p>
+      <p class="note">Practice dots, made up for this page.</p>
+    </figure>
+  </section>
+
+  <section class="band" id="research">
+    <div class="wrap">
+      <h2>Research</h2>
+      <article class="paper">
+        <h3>When can you trust an AI's explanation?</h3>
+        <div>
+          <p class="status">Accepted, publication in progress</p>
+          <p>Image models can show a heat map of the parts of a picture they used. This paper asks when that map can still be trusted, once the pictures become noisy, blurred or low in contrast.</p>
+          <p>We joined two warning signs into one trust score and tested it 2,600 times. It helped with pixel noise. Overall, simple confidence scores did better, and when contrast changed it sometimes trusted bad explanations.</p>
+          <p class="tools">Written with classmates and faculty: “Explanation Trust Under Distribution Shift: A Systematic Evaluation of Calibration- and Stability-Based Reliability Signals”</p>
+        </div>
+      </article>
+      <article class="paper">
+        <h3>Tamil-English code-mixing</h3>
+        <div>
+          <p class="status">Research in progress</p>
+          <p>Many Tamil speakers switch between Tamil and English in the same sentence, and sometimes inside a single word. Most speech technology is built for one language at a time. This research looks at how well it copes with the way people really talk.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <h3>Finding what made a cloud bill go up</h3>
+        <div>
+          <p>When a company's cloud bill jumps, most tools only say that it changed. This paper works out why. It asks what the bill would have been without each possible cause, then shares the extra cost fairly between them.</p>
+          <p>We tested it on simulated bills built from real Azure usage data. When several things went wrong together, it found 79% of the true causes, against 41% for simple threshold rules. The trade-off is that it also named some wrong causes, which the rules did not.</p>
+          <p class="tools">Paper draft with a classmate and a faculty member: “Counterfactual Cost Attribution for Multi-Cloud Billing Anomalies”</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap about" id="about">
+    <h2>About</h2>
+    <dl>
+      <div><dt>Course</dt><dd>Integrated MSc Data Science, from 2023</dd></div>
+      <div><dt>College</dt><dd>Amrita Vishwa Vidyapeetham, Coimbatore</dd></div>
+      <div><dt>Interests</dt><dd>Trustworthy AI, speech and language, cause and effect, deep learning, computer vision, cloud costs</dd></div>
+      <div><dt>Data tools</dt><dd>Python, pandas, NumPy, Matplotlib, Seaborn, Excel, Hadoop</dd></div>
+      <div><dt>Machine learning</dt><dd>scikit-learn, TensorFlow, PyTorch, OpenCV, spaCy, NLTK</dd></div>
+      <div><dt>Databases</dt><dd>SQLite, MongoDB, Supabase</dd></div>
+      <div><dt>Web tools</dt><dd>HTML, CSS, JavaScript, Flask, Gradio, Wix, GitHub Pages, PythonAnywhere</dd></div>
+      <div><dt>Certificate</dt><dd>Business Analysis &amp; Process Management, Coursera</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap contact" id="contact">
+    <h2>Say hello</h2>
+    <p><a class="mail" href="mailto:abishekvm10@gmail.com">abishekvm10@gmail.com</a></p>
+  </section>
+</main>
+<script src="fit.js"></script>
+</body>
+</html>

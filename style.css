@@ -1,0 +1,82 @@
+:root {
+  --ivory: #faf7ef;
+  --band: #eee9db;
+  --ink: #23262e;
+  --soft: #5b5e66;
+  --blue: #27477a;
+  --pale: #a9b4c6;
+  --line: #d8d2c2;
+  --serif: "Libre Caslon Display", "Iowan Old Style", Palatino, Georgia, serif;
+  --sans: "Hanken Grotesk", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--ivory); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); }
+.wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.12; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 5.4vw, 4.25rem); }
+h2 { font-size: clamp(2rem, 3.6vw, 2.75rem); margin-bottom: 2rem; }
+h3 { font-size: 1.75rem; margin-bottom: .5rem; }
+p { margin: 0 0 .75rem; max-width: 60ch; text-wrap: pretty; }
+a { color: var(--blue); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+section { scroll-margin-top: 1rem; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem 1rem; z-index: 2; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 2rem; padding-block: 1.5rem; }
+.name { font: 400 1.5rem/1.2 var(--serif); color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 0 1.75rem; }
+nav a { color: var(--ink); text-decoration: none; padding-block: .5rem; }
+nav a:hover { text-decoration: underline; }
+
+.hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 4.5rem; align-items: center; padding-block: 4rem 6rem; }
+.lead { font-size: 1.2rem; color: var(--soft); margin: 1.5rem 0 2rem; max-width: 36ch; }
+.button { display: inline-block; background: var(--blue); color: #fff; text-decoration: none; padding: .8rem 1.5rem; border-radius: 4px; }
+.button:hover { background: #1b3560; }
+
+figure { margin: 0; min-width: 0; }
+figcaption strong { display: block; font-weight: 600; }
+figcaption span { color: var(--soft); }
+#plot { display: block; width: 100%; height: auto; margin-top: 1.25rem; overflow: visible; }
+#plot .axis { fill: none; stroke: #c9c2b0; }
+#plot .gap { stroke: #a9b4c6; }
+#line { stroke: var(--blue); stroke-width: 2.5; }
+.dot { fill: var(--blue); stroke: var(--ivory); stroke-width: 2; cursor: grab; touch-action: none; }
+.dot:hover, .dot:focus-visible { r: 9px; }
+.dot:active { cursor: grabbing; }
+.under { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin: 1rem 0 0; max-width: none; }
+.under button { font: inherit; color: var(--blue); background: none; border: 1px solid var(--blue); border-radius: 4px; padding: .3rem .9rem; cursor: pointer; }
+.under button:hover { background: var(--blue); color: #fff; }
+.note { margin: .5rem 0 0; font-size: .9375rem; color: var(--soft); }
+
+.tools { color: var(--soft); font-size: .9375rem; }
+
+.band { background: var(--band); padding-block: 5rem; }
+.paper { display: grid; grid-template-columns: 1fr 1.7fr; gap: 1rem 2.5rem; padding-block: 2.25rem; border-top: 1px solid #d3cbb6; }
+.paper:last-child { padding-bottom: 0; }
+.paper .tools { margin: 0; }
+.paper .status { font-weight: 600; color: var(--blue); }
+
+.about { padding-block: 5rem; display: grid; grid-template-columns: 1fr 1.7fr; gap: 2rem 2.5rem; }
+dl { margin: 0; }
+dl div { display: grid; grid-template-columns: 10rem 1fr; gap: 1rem; padding-block: .9rem; border-bottom: 1px solid var(--line); }
+dl div:first-child { padding-top: 0; }
+dt { color: var(--soft); }
+dd { margin: 0; }
+
+.contact { padding-block: 1rem 6rem; }
+.contact h2 { margin-bottom: .75rem; }
+.mail { font: 400 clamp(1.5rem, 4.5vw, 2.75rem)/1.3 var(--serif); overflow-wrap: anywhere; }
+
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; gap: 3rem; padding-block: 2rem 4rem; }
+  .paper, .about { grid-template-columns: 1fr; }
+  .band, .about { padding-block: 3.5rem; }
+  .about { gap: 0; }
+  .dot { r: 9px; }
+  nav { gap: 0 1.25rem; }
+  dl div { grid-template-columns: 7rem 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
